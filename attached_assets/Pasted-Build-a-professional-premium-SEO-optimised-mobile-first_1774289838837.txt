@@ -1,0 +1,494 @@
+Build a professional, premium, SEO-optimised, mobile-first 5-page website for 
+"उदय वॉटर सप्लायर" (Uday Water Supplier) — a 27-year-old water tanker supply 
+business in Nashik, Maharashtra, India.
+
+---
+
+## REAL IMAGES AVAILABLE (already in /images/ folder — use these exactly)
+
+- images/udaytanker.webp     → Orange Tata FE water tanker truck, side/front view, 
+                               local Nashik yard setting with Hindi signage in background
+- images/udaytanker2.webp    → Red water tanker, rear view, in a covered shed/yard
+- images/udaybanner.webp     → Real business signboard: "उदय वॉटर सप्लायर" on black 
+                               gate with marigold flowers, showing address + phone
+- images/uday.jpg            → Professional hero shot: blue Uday Water Supplier tanker 
+                               with two staff members standing in front of a Nashik 
+                               residential colony at golden hour
+
+IMAGE USAGE INSTRUCTIONS:
+- uday.jpg → Use as HERO background on homepage (full-screen with dark overlay)
+- udaybanner.webp → Use in About page and Footer as brand identity
+- udaytanker.webp → Use in Services page and Gallery
+- udaytanker2.webp → Use in Gallery page and About page
+- For any additional image placeholders needed (e.g. residential delivery scene, 
+  industrial supply scene), use a deep saffron-to-navy CSS gradient with a 💧 water 
+  drop SVG overlay — do NOT use stock image URLs
+
+---
+
+## AI IMAGE PROMPTS (for Replit AI image generation or Midjourney — generate and 
+## save to /images/ with these filenames)
+
+1. images/ai-residential.webp
+   Prompt: "Orange Indian water tanker truck parked outside a Maharashtra-style 
+   residential building in Nashik, worker in blue uniform connecting hose pipe to 
+   overhead tank, golden afternoon light, marigold garlands on building entrance, 
+   realistic photo style, local Indian setting"
+
+2. images/ai-industrial.webp  
+   Prompt: "Orange water tanker truck supplying water to an industrial factory in 
+   Nashik MIDC area, Maharashtra, India, large pipes and industrial infrastructure, 
+   overcast sky, realistic photo style"
+
+3. images/ai-delivery.webp
+   Prompt: "Indian water tanker driver in Maharashtra, friendly middle-aged man 
+   in uniform standing next to an orange water tanker, Nashik city streets, 
+   local tea stall and Hindi signboards visible in background, realistic photo"
+
+---
+
+## BUSINESS DETAILS
+
+- Business Name: उदय वॉटर सप्लायर (Uday Water Supplier)
+- Tagline: "नाशिकचा विश्वासू पाणी पुरवठादार | Nashik's Most Trusted Water Supply Since 1997"
+- Google Rating: ⭐ 5.0 (184 reviews)
+- Phone: 085528 88123
+- WhatsApp: wa.me/918552888123
+- Address: Satpur MIDC Rd, behind ABB Company, Someshwar Colony, Satpur Colony, 
+  Nashik, Maharashtra 422007
+- Google Maps Short Link: https://maps.app.goo.gl/jKBE3rYpdriAzV3h7
+- Hours: Open 24 hours, 7 days a week
+- Services: Residential, Industrial, Commercial water tanker supply
+- USP: 27 years of trusted service, 24/7 availability, 500+ happy customers
+
+---
+
+## TECH STACK
+
+- Pure HTML5 + CSS3 + Vanilla JavaScript (no frameworks — keep it fast for SEO)
+- 5 separate HTML pages: index.html, about.html, services.html, gallery.html, contact.html
+- Shared nav and footer via JS include OR copy-pasted (keep it simple for Replit)
+- Google Fonts: "Mukta" (for Devanagari/Marathi text) + "Cormorant Garamond" 
+  (English headings, premium feel) + "DM Sans" (body copy)
+- Fully mobile-first responsive (most users are Android phone users in Nashik)
+
+---
+
+## COLOR PALETTE (based on actual tanker colors and Maharashtrian identity)
+
+:root {
+  --primary: #C0392B;        /* Deep saffron-red — matches actual orange-red tankers */
+  --primary-dark: #922B21;   /* Darker red for hover states */
+  --accent: #E67E22;         /* Warm orange — Maharashtra saffron energy */
+  --navy: #0A1628;           /* Deep navy for text and dark sections */
+  --sky: #2980B9;            /* Water blue accent */
+  --gold: #F39C12;           /* Gold for stars, awards, trust badges */
+  --white: #FAFAFA;
+  --light-bg: #FDF6F0;       /* Warm off-white — feels local, not clinical */
+  --text: #2C2C2C;
+}
+
+---
+
+## TYPOGRAPHY
+
+- Load from Google Fonts:
+  @import url('https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+- Headings (English): Cormorant Garamond, serif
+- Marathi/Hindi text: Mukta, sans-serif  
+- Body: DM Sans, sans-serif
+- Display sizes: h1=clamp(2.5rem,6vw,4.5rem), h2=clamp(1.8rem,4vw,3rem)
+
+---
+
+## PAGE 1: HOME (index.html)
+
+### Hero Section
+- Full-screen background: images/uday.jpg with a dark gradient overlay 
+  (linear-gradient from rgba(10,22,40,0.75) to rgba(10,22,40,0.4))
+- Main headline (Marathi, large, Mukta font, white):
+  "नाशिकचा विश्वासू पाणी पुरवठादार"
+- Sub-headline (English, Cormorant Garamond, white/gold):
+  "Nashik's Most Trusted Water Tanker Supplier Since 1997"
+- Small tagline: "Residential • Industrial • Commercial | 24/7 Available"
+- Two CTA buttons side by side:
+  Button 1 (saffron/orange, filled): "📞 Call Now: 085528 88123" → href="tel:08552888123"
+  Button 2 (white outline): "📍 Get Directions" → href="https://maps.app.goo.gl/jKBE3rYpdriAzV3h7" target="_blank"
+- Small scroll indicator arrow at bottom
+
+### Trust Bar (just below hero, dark navy background)
+- 4 animated counter badges in a row (count up on scroll):
+  🌟 5.0 Google Rating | 🏆 27+ Years Experience | 🚛 500+ Happy Customers | 🕐 24/7 Service
+- On mobile: 2x2 grid layout
+
+### About Snippet Section
+- Left: image of udaybanner.webp (the real shop sign photo with the marigold gate)
+  Style it with a slight rotation (-2deg) and a box shadow for character
+- Right: Heading "॥ श्री ॥ — आमच्याबद्दल" with English sub "About Uday Water Supplier"
+  Body text (DM Sans): "Since 1997, Uday Water Supplier has been the most trusted 
+  name for water tanker services in Nashik. From the factories of Satpur MIDC to 
+  the homes of Someshwar Colony — we deliver pure water, on time, every time. 
+  आमची सेवा म्हणजे विश्वास."
+- Link: "Read Our Full Story →" → about.html
+
+### Services Preview (3 Cards)
+Card 1 — 🏠 Residential
+  Image: ai-residential.webp (or gradient fallback)
+  "Apartments, societies, bungalows — we deliver to your doorstep in Nashik"
+Card 2 — 🏭 Industrial  
+  Image: ai-industrial.webp
+  "Factories, construction sites, MIDC units — bulk supply, zero downtime"
+Card 3 — 🏢 Commercial
+  Image: gradient placeholder
+  "Hotels, offices, event venues — scheduled or emergency delivery"
+Each card: hover lift effect (translateY -8px), card shadow deepens on hover
+
+### Google Reviews Strip
+- Section heading: "⭐ नाशिककरांचा विश्वास | What Nashik Says"
+- 3 review cards (white cards, subtle shadow, on light-bg):
+  Review 1: "Excellent Experience and Very Prompt response Quality and Quantity 
+             Very Well 💯🎉" — Google Reviewer
+  Review 2: "Fresh Water Supply Best Service Good Communication.." — Google Reviewer  
+  Review 3: "Excellent work Very Fast Service" — Google Reviewer
+- Below: "⭐⭐⭐⭐⭐ 5.0 — 184 Reviews on Google" with link to Maps
+
+### Why Choose Us Section (dark navy background)
+- 4 icon + text blocks in a 2x2 grid:
+  💧 Pure Quality Water — "Clean, fresh water delivered from trusted sources"
+  ⚡ Fast Delivery — "On-time delivery anywhere in Nashik district"
+  📞 24/7 Available — "Call us anytime, day or night — we never sleep"
+  🛡️ 27 Years Trusted — "A household name in Nashik since 1997"
+
+### CTA Banner (saffron/red gradient background)
+- Bold text: "पाण्याची गरज आहे? आत्ताच कॉल करा!"
+- Sub: "Emergency or scheduled — we're always ready"
+- Big orange button: "📞 085528 88123"
+- Second line: "या WhatsApp वर संपर्क करा →" → wa.me link
+
+---
+
+## PAGE 2: ABOUT (about.html)
+
+### Hero Banner
+- Background: udaybanner.webp with dark overlay
+- Title: "आमची कहाणी | Our Story"
+- Subtitle: "27 Years of Trust in Nashik"
+
+### Story Section
+- Two-column: text left, image right (udaytanker.webp — the orange Tata FE truck)
+- Story text: "It all started in 1997 in the heart of Nashik's Satpur MIDC area. 
+  With one tanker and one promise — to deliver water reliably to every corner of 
+  Nashik — Uday Water Supplier was born. Today, 27 years later, we are proud to 
+  serve 500+ homes, factories, and businesses across Nashik with the same dedication.
+  नाशिकच्या प्रत्येक घरापर्यंत पाणी पोहोचवणे हेच आमचे ध्येय."
+
+### Timeline (vertical, alternating left-right)
+- 1997 → Founded in Satpur Colony, Nashik. Started with 1 tanker.
+- 2000 → Expanded to serve Satpur MIDC industrial clients
+- 2005 → Fleet grew to 3+ tankers, covering all of Nashik
+- 2010 → Became the go-to supplier for residential colonies in Nashik
+- 2015 → 200+ regular customers, 24/7 service launched
+- 2020 → 400+ customers, pandemic emergency supply service
+- 2024 → 500+ customers, ⭐5.0 Google rating, 184 reviews
+
+### Why 27 Years? Section (4 pillars with icons)
+- विश्वास (Trust) | गुणवत्ता (Quality) | वेळेत सेवा (Timely Service) | स्थानिक संपर्क (Local Roots)
+
+### Map Section
+- Heading: "आमचं ठिकाण | Find Us"
+- Embed Google Maps as an iframe:
+  <iframe 
+    src="https://maps.app.goo.gl/jKBE3rYpdriAzV3h7"
+    width="100%" height="400" style="border:0;" allowfullscreen="" 
+    loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+  NOTE: Convert the short link to a proper embed URL. Use this embed src:
+  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3749.0!2d73.7!3d19.99!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zVWRheSBXYXRlciBTdXBwbGllcg!5e0!3m2!1sen!2sin!4v1"
+  OR just use the directions link as href on a "View on Google Maps" button that 
+  links to: https://maps.app.goo.gl/jKBE3rYpdriAzV3h7
+
+---
+
+## PAGE 3: SERVICES (services.html)
+
+### Hero
+- Background: udaytanker2.webp (the red tanker rear view) with dark overlay
+- Title: "आमच्या सेवा | Our Services"
+- Sub: "Water Tanker Supply for Every Need in Nashik"
+
+### 3 Main Service Sections (each full-width alternating layout)
+
+SERVICE 1 — 🏠 Residential Water Supply
+Image: ai-residential.webp (left side)
+Text (right):
+  Heading: "घरगुती पाणी पुरवठा | Residential Supply"
+  - Apartments & Housing Societies
+  - Individual Bungalows & Villas  
+  - Construction sites in Nashik
+  Capacity: 5,000L to 20,000L tankers available
+  CTA: "Book Residential Delivery →" → tel:08552888123
+
+SERVICE 2 — 🏭 Industrial Water Supply  
+Image: ai-industrial.webp (right side, so text is left)
+Text:
+  Heading: "औद्योगिक पाणी पुरवठा | Industrial Supply"
+  - MIDC factories & manufacturing units (Satpur, Ambad, Sinnar)
+  - Construction projects (bulk orders welcome)
+  - Emergency industrial supply
+  Capacity: Bulk orders available, repeat schedule contracts
+  CTA: "Get Industrial Quote →" → tel:08552888123
+
+SERVICE 3 — 🏢 Commercial Water Supply
+Image: gradient placeholder (water blue gradient)
+Text:
+  Heading: "व्यापारी पाणी पुरवठा | Commercial Supply"
+  - Hotels, Restaurants & Banquet Halls
+  - Corporate Offices & IT Parks
+  - Event Venues & Marriage Halls
+  CTA: "Book Commercial Supply →" → tel:08552888123
+
+### Emergency Service Banner (red background)
+- "🚨 आपत्कालीन पाणी पुरवठा | Emergency Water Supply"
+- "Available 24 hours, 7 days a week — call us RIGHT NOW"
+- Big flashing pulse-animation button: "CALL: 085528 88123"
+
+### Pricing Note
+- Soft card: "💬 किंमतीसाठी संपर्क करा | Contact for Best Rates"
+  "We offer competitive pricing for all areas of Nashik. 
+   Regular customers get priority scheduling and special rates."
+
+---
+
+## PAGE 4: GALLERY (gallery.html)
+
+### Hero
+- Simple navy banner: "आमचे टँकर | Our Fleet & Gallery"
+
+### Photo Grid (CSS Grid, 3 cols desktop / 2 cols tablet / 1 col mobile)
+Display these images with captions:
+
+1. images/uday.jpg
+   Caption: "उदय वॉटर सप्लायर — आमची टीम | Our Team & Tanker"
+
+2. images/udaytanker.webp  
+   Caption: "Tata FE Water Tanker — नाशिकच्या रस्त्यावर | On Nashik Roads"
+
+3. images/udaytanker2.webp
+   Caption: "आमचा ताफा | Our Fleet — Ready for Delivery"
+
+4. images/udaybanner.webp
+   Caption: "आमचं ऑफिस | Our Office — Satpur Colony, Nashik"
+
+5-8. Gradient placeholder cards (navy-to-saffron gradient + 💧 icon):
+   5. "Residential Delivery — Nashik Colony"
+   6. "Industrial Supply — Satpur MIDC"  
+   7. "Water Tanker Fleet"
+   8. "24/7 Service in Nashik"
+
+### Lightbox: On image click, show full-screen overlay with close button (pure JS)
+
+### CTA below gallery:
+"अधिक माहितीसाठी संपर्क करा | Want to Book a Delivery?"
+Button: "📞 Call: 085528 88123"
+
+---
+
+## PAGE 5: CONTACT (contact.html)
+
+### Hero: Navy background
+"संपर्क करा | Contact Us — We're Available 24/7"
+
+### Contact Info Cards (3 cards side by side, mobile: stacked)
+Card 1 — 📞 Phone
+  "085528 88123"
+  Large, clickable: href="tel:08552888123"
+  Sub: "24 तास उपलब्ध | Available 24 Hours"
+
+Card 2 — 💬 WhatsApp  
+  "WhatsApp वर संदेश पाठवा"
+  Green button: href="https://wa.me/918552888123"
+  
+Card 3 — 📍 Address
+  "Satpur MIDC Rd, behind ABB Company,
+   Someshwar Colony, Satpur Colony,
+   Nashik, Maharashtra 422007"
+  Link to Maps: https://maps.app.goo.gl/jKBE3rYpdriAzV3h7
+
+### Contact Form
+Fields:
+- आपले नाव (Full Name) — required
+- फोन नंबर (Phone Number) — required, tel input
+- नाशिकमधील भाग (Area in Nashik) — text
+- पाण्याची गरज किती? (Water Requirement in Litres) — select: 5000L / 10000L / 15000L / 20000L / Custom
+- संदेश (Message) — textarea
+Submit button (saffron): "📩 विनंती पाठवा | Send Request"
+Form action: mailto:udaywatersupplier@gmail.com (or leave empty with JS alert confirmation)
+
+### Google Maps Embed
+- Full-width map embed below the form
+- Use an iframe with src pointing to Google Maps search for the address
+- Fallback: Large button "📍 Google Maps वर पहा → Open in Maps" 
+  href="https://maps.app.goo.gl/jKBE3rYpdriAzV3h7" target="_blank"
+
+### Business Hours Card
+Mon–Sun: Open 24 Hours
+"आम्ही कधीही उपलब्ध आहोत — Emergency असल्यास लगेच कॉल करा"
+
+---
+
+## SHARED COMPONENTS
+
+### Navigation Bar (sticky, white background, shadow on scroll)
+Logo: "॥ श्री ॥ उदय वॉटर सप्लायर" (left side, Mukta font, red color)
+Links: Home | About | Services | Gallery | Contact
+Right side: Orange CTA button "📞 Call Now" → tel:08552888123
+Mobile: Hamburger menu → slide-down nav links
+Active page link highlighted in saffron-red
+
+### Footer (dark navy background)
+- Logo + tagline
+- Three columns: Quick Links | Contact Info | Service Areas in Nashik
+  Service Areas: Satpur | Ambad | Nashik Road | Cidco | Gangapur Road | Trimbakeshwar
+- Bottom strip: "© 2024 उदय वॉटर सप्लायर | Nashik, Maharashtra | ⭐ 5.0 Google Rating"
+- Social: WhatsApp link | Google Maps link
+
+### Floating Buttons (always visible)
+1. WhatsApp button (bottom-right, green circle, 60px, fixed position):
+   href="https://wa.me/918552888123" target="_blank"
+   Icon: WhatsApp SVG or Unicode 💬
+   Small tooltip on hover: "WhatsApp वर संपर्क करा"
+
+2. Mobile sticky bottom bar (only on screens <768px):
+   Full-width fixed bottom bar: [📞 Call Now: 085528 88123]
+   Background: saffron-orange gradient, white bold text
+
+---
+
+## SEO (add to EVERY page)
+
+### Title Tags (unique per page):
+- index.html: "उदय वॉटर सप्लायर | Best Water Tanker Supplier in Nashik | 24/7 Service"
+- about.html: "About Us | 27 Years Trusted Water Supply Nashik | Uday Water Supplier"
+- services.html: "Water Tanker Services Nashik | Residential Industrial Commercial | उदय वॉटर"
+- gallery.html: "Water Tanker Fleet Gallery Nashik | उदय वॉटर सप्लायर Photos"
+- contact.html: "Contact Water Tanker Nashik | 085528 88123 | Satpur MIDC | Uday Water"
+
+### Meta Description (per page):
+- index.html: "Best water tanker supplier in Nashik since 1997. Residential, industrial 
+  & commercial water supply. 24/7 available. ⭐5.0 Google rating. Call 085528 88123."
+- services.html: "Water tanker services in Nashik — residential colonies, MIDC factories, 
+  hotels, construction sites. Fast delivery, bulk supply. पाणी टँकर नाशिक."
+- contact.html: "Contact Uday Water Supplier Nashik. Phone: 085528 88123. Satpur MIDC Rd, 
+  Someshwar Colony. Open 24 hours. Best water tanker Nashik."
+
+### Keywords meta (all pages):
+"water tanker Nashik, water supplier Nashik, best water tanker Nashik, पाणी टँकर नाशिक,
+industrial water supply Nashik, water tanker Satpur MIDC, 24 hour water supply Nashik,
+water delivery Nashik Maharashtra, उदय वॉटर सप्लायर, water tanker service Nashik"
+
+### JSON-LD Schema (index.html only):
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "उदय वॉटर सप्लायर",
+  "alternateName": "Uday Water Supplier",
+  "description": "27-year-old trusted water tanker supplier in Nashik, Maharashtra serving residential, industrial and commercial customers 24/7.",
+  "url": "https://udaywatersupplier.in",
+  "telephone": "+918552888123",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Satpur MIDC Rd, behind ABB Company, Someshwar Colony",
+    "addressLocality": "Nashik",
+    "addressRegion": "Maharashtra",
+    "postalCode": "422007",
+    "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 19.9975,
+    "longitude": 73.7898
+  },
+  "openingHours": "Mo-Su 00:00-24:00",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "184"
+  },
+  "sameAs": ["https://maps.app.goo.gl/jKBE3rYpdriAzV3h7"]
+}
+</script>
+
+### Open Graph Tags (all pages):
+<meta property="og:type" content="website">
+<meta property="og:title" content="उदय वॉटर सप्लायर | Nashik's Best Water Tanker Supplier">
+<meta property="og:description" content="27 years trusted water supply in Nashik. Call 085528 88123">
+<meta property="og:image" content="images/uday.jpg">
+<meta property="og:url" content="https://udaywatersupplier.in">
+
+### robots.txt:
+User-agent: *
+Allow: /
+Sitemap: https://udaywatersupplier.in/sitemap.xml
+
+### sitemap.xml:
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://udaywatersupplier.in/</loc><priority>1.0</priority></url>
+  <url><loc>https://udaywatersupplier.in/about.html</loc><priority>0.8</priority></url>
+  <url><loc>https://udaywatersupplier.in/services.html</loc><priority>0.9</priority></url>
+  <url><loc>https://udaywatersupplier.in/gallery.html</loc><priority>0.6</priority></url>
+  <url><loc>https://udaywatersupplier.in/contact.html</loc><priority>0.8</priority></url>
+</urlset>
+
+---
+
+## ANIMATIONS & INTERACTIONS (CSS + Vanilla JS)
+
+1. Scroll reveal: Elements fade in + slide up as they enter viewport
+   Use IntersectionObserver API — add class 'visible' when element enters view
+   CSS: .reveal { opacity:0; transform:translateY(30px); transition:0.6s ease }
+        .reveal.visible { opacity:1; transform:translateY(0) }
+
+2. Counter animation: Stats count from 0 to target on scroll
+   e.g., "0" → "27" (years), "0" → "500" (customers), "0" → "184" (reviews)
+
+3. Nav: Add 'scrolled' class to nav after scrolling 50px (adds shadow + shrink)
+
+4. Mobile hamburger: Toggle nav links with smooth max-height animation
+
+5. Hero: Subtle parallax on background image using scroll event listener
+
+6. Cards: CSS hover — transform:translateY(-8px), box-shadow deepens
+
+7. WhatsApp button: Gentle pulse/bounce animation every 3 seconds to draw attention
+
+8. Gallery lightbox: Click image → full-screen overlay → ESC or X to close
+
+---
+
+## FILE STRUCTURE
+
+/
+├── index.html
+├── about.html  
+├── services.html
+├── gallery.html
+├── contact.html
+├── css/
+│   └── style.css         (all shared styles + page-specific styles)
+├── js/
+│   └── main.js           (nav, scroll reveal, counter, lightbox, hamburger)
+├── images/
+│   ├── uday.jpg          (PROVIDED — hero image)
+│   ├── udaytanker.webp   (PROVIDED — orange Tata FE tanker)
+│   ├── udaytanker2.webp  (PROVIDED — red tanker rear view)
+│   └── udaybanner.webp   (PROVIDED — business signboard photo)
+├── robots.txt
+└── sitemap.xml
+
+---
+
+Make the website feel authentic, grounded, and community-proud — like it was built 
+by a local Nashik agency that deeply understands Maharashtrian business culture. 
+The "॥श्री॥" spirit from the real business banner should flow through the design.

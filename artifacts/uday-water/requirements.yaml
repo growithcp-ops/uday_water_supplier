@@ -1,0 +1,20 @@
+packages:
+  "framer-motion": "For smooth scroll reveals and page transitions"
+  "react-countup": "For animated counter numbers on the trust bar"
+  "react-intersection-observer": "For triggering animations when scrolling into view"
+
+images:
+  - path: "artifacts/uday-water/public/images/ai-residential.png"
+    description: "A modern residential apartment complex in India with clean water supply imagery, sunny bright day, photorealistic, high quality"
+    aspect_ratio: "16:9"
+  - path: "artifacts/uday-water/public/images/ai-industrial.png"
+    description: "Industrial factory setting in Maharashtra, India with large water storage tanks, professional operations, photorealistic"
+    aspect_ratio: "16:9"
+  - path: "artifacts/uday-water/public/images/ai-delivery.png"
+    description: "A smiling Indian water delivery truck driver in uniform, standing proudly, sunny day, professional and trustworthy, photorealistic"
+    aspect_ratio: "3:4"
+
+notes:
+  - "No backend API exists for this static website."
+  - "Contact forms will use browser alert() to simulate submission."
+  - "Wouter is used for routing."

@@ -4,6 +4,20 @@
 
 pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
 
+## Artifacts
+
+### `artifacts/uday-water` — Uday Water Supplier Website
+A 5-page React + Vite marketing website for उदय वॉटर सप्लायर (Uday Water Supplier), a 27-year-old water tanker supply business in Nashik, Maharashtra.
+
+- Pages: Home, About, Services, Gallery, Contact
+- Bilingual (Marathi + English) content
+- Fonts: Mukta (Marathi), Cormorant Garamond (headings), DM Sans (body)
+- Color palette: Saffron-red (#C0392B), Deep Navy (#0A1628), Warm Orange (#E67E22)
+- Real photos in `/public/images/` — uday.jpg, udaybanner.webp, udaytanker.webp, udaytanker2.webp
+- AI-generated images: ai-residential.png, ai-industrial.png, ai-delivery.png
+- Packages: framer-motion, react-countup, react-intersection-observer, wouter
+- No backend API — purely static marketing site
+
 ## Stack
 
 - **Monorepo tool**: pnpm workspaces
