@@ -36,42 +36,54 @@ export function Layout({ children }: { children: React.ReactNode }) {
         }`}
       >
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between">
+          <div className="grid grid-cols-3 items-center">
+            {/* Left: Logo */}
             <Link href="/" className="flex items-center gap-2 group">
-              <span className="text-primary text-2xl md:text-3xl font-bold font-marathi tracking-tight group-hover:text-primary-dark transition-colors">
-                ॥ श्री ॥ उदय वॉटर सप्लायर
+              <span className="text-primary text-xl md:text-2xl font-bold font-marathi tracking-tight group-hover:text-primary-dark transition-colors">
+                उदय वॉटर सप्लायर
               </span>
             </Link>
 
-            {/* Desktop Nav */}
-            <nav className="hidden md:flex items-center gap-8">
-              {navLinks.map((link) => (
-                <Link
-                  key={link.name}
-                  href={link.path}
-                  className={`text-sm font-semibold uppercase tracking-wider transition-colors hover:text-primary ${
-                    location === link.path ? "text-primary" : "text-navy"
-                  }`}
-                >
-                  {link.name}
-                </Link>
-              ))}
+            {/* Center: ॥ श्री ॥ */}
+            <div className="hidden md:flex justify-center">
+              <span className="text-primary font-marathi font-bold text-2xl tracking-widest select-none">
+                ॥ श्री ॥
+              </span>
+            </div>
+
+            {/* Mobile: empty center */}
+            <div className="md:hidden"></div>
+
+            {/* Right: Nav links + Call Now */}
+            <div className="flex items-center justify-end gap-6">
+              <nav className="hidden md:flex items-center gap-6">
+                {navLinks.map((link) => (
+                  <Link
+                    key={link.name}
+                    href={link.path}
+                    className={`text-sm font-semibold uppercase tracking-wider transition-colors hover:text-primary ${
+                      location === link.path ? "text-primary" : "text-navy"
+                    }`}
+                  >
+                    {link.name}
+                  </Link>
+                ))}
+              </nav>
               <a
                 href="tel:08552888123"
-                className="flex items-center gap-2 px-6 py-2.5 rounded-full bg-gradient-to-r from-accent to-primary text-white font-bold shadow-lg shadow-primary/20 hover:shadow-xl hover:-translate-y-0.5 transition-all"
+                className="hidden md:flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-accent to-primary text-white font-bold shadow-lg shadow-primary/20 hover:shadow-xl hover:-translate-y-0.5 transition-all text-sm"
               >
                 <Phone className="w-4 h-4" />
                 Call Now
               </a>
-            </nav>
-
-            {/* Mobile Menu Toggle */}
-            <button
-              className="md:hidden p-2 text-navy"
-              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            >
-              {isMobileMenuOpen ? <X className="w-7 h-7" /> : <Menu className="w-7 h-7" />}
-            </button>
+              {/* Mobile Menu Toggle */}
+              <button
+                className="md:hidden p-2 text-navy"
+                onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              >
+                {isMobileMenuOpen ? <X className="w-7 h-7" /> : <Menu className="w-7 h-7" />}
+              </button>
+            </div>
           </div>
         </div>
 

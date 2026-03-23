@@ -7,18 +7,19 @@ export default function Services() {
     <div className="w-full">
       {/* Hero */}
       <section className="relative pt-32 pb-20 md:pt-48 md:pb-32 w-full flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 w-full h-full bg-navy">
+        <div className="absolute inset-0 w-full h-full">
           <img 
             src={`${import.meta.env.BASE_URL}images/udaytanker2.webp`} 
             alt="Water Tanker Services" 
-            className="w-full h-full object-cover object-center opacity-30 mix-blend-overlay"
+            className="w-full h-full object-cover object-center"
           />
+          <div className="absolute inset-0 bg-navy/80"></div>
         </div>
-        <div className="relative z-10 container mx-auto px-4 text-center text-white">
+        <div className="relative z-10 container mx-auto px-4 text-center hero-text">
           <Reveal>
-            <h1 className="text-5xl md:text-7xl font-serif font-bold mb-4 drop-shadow-lg">Our Services</h1>
-            <p className="text-xl md:text-2xl text-gray-300 max-w-2xl mx-auto">
-              Comprehensive water supply solutions tailored for Nashik.
+            <h1 className="text-5xl md:text-7xl font-marathi font-bold mb-4 text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]">आमच्या सेवा</h1>
+            <p className="text-xl md:text-2xl font-serif text-yellow-200 max-w-2xl mx-auto drop-shadow-md">
+              Our Services | Water Tanker Supply for Every Need in Nashik
             </p>
           </Reveal>
         </div>

@@ -7,17 +7,18 @@ export default function About() {
     <div className="w-full">
       {/* Hero */}
       <section className="relative pt-32 pb-20 md:pt-48 md:pb-32 w-full flex items-center justify-center overflow-hidden bg-navy">
-        <div className="absolute inset-0 w-full h-full opacity-40">
+        <div className="absolute inset-0 w-full h-full">
           <img 
             src={`${import.meta.env.BASE_URL}images/udaybanner.webp`} 
             alt="Uday Water Banner" 
-            className="w-full h-full object-cover object-center filter grayscale blur-[2px]"
+            className="w-full h-full object-cover object-center"
           />
+          <div className="absolute inset-0 bg-navy/80"></div>
         </div>
-        <div className="relative z-10 container mx-auto px-4 text-center text-white">
+        <div className="relative z-10 container mx-auto px-4 text-center hero-text">
           <Reveal>
-            <h1 className="text-5xl md:text-7xl font-marathi font-bold mb-4">आमची कहाणी</h1>
-            <h2 className="text-2xl md:text-4xl font-serif text-accent">Our Story</h2>
+            <h1 className="text-5xl md:text-7xl font-marathi font-bold mb-4 text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]">आमची कहाणी</h1>
+            <h2 className="text-2xl md:text-4xl font-serif text-yellow-300 drop-shadow-md">Our Story — 27 Years of Trust in Nashik</h2>
           </Reveal>
         </div>
       </section>

@@ -75,11 +75,21 @@ export default function Gallery() {
   return (
     <div className="w-full min-h-screen">
       {/* Hero */}
-      <section className="pt-32 pb-20 bg-navy text-white text-center">
-        <Reveal>
-          <h1 className="text-5xl md:text-6xl font-marathi font-bold mb-4">आमचे टँकर</h1>
-          <h2 className="text-2xl font-serif text-accent">Our Fleet & Gallery</h2>
-        </Reveal>
+      <section className="relative pt-32 pb-20 md:pt-48 md:pb-32 w-full flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 w-full h-full">
+          <img 
+            src={`${import.meta.env.BASE_URL}images/uday.jpg`} 
+            alt="Uday Water Supplier Fleet Gallery" 
+            className="w-full h-full object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-navy/80"></div>
+        </div>
+        <div className="relative z-10 container mx-auto px-4 text-center hero-text">
+          <Reveal>
+            <h1 className="text-5xl md:text-6xl font-marathi font-bold mb-4 text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]">आमचे टँकर</h1>
+            <h2 className="text-2xl md:text-3xl font-serif text-yellow-200 drop-shadow-md">Our Fleet & Gallery | उदय वॉटर सप्लायर</h2>
+          </Reveal>
+        </div>
       </section>
 
       {/* Grid */}

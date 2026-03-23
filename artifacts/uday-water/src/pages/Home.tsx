@@ -24,7 +24,7 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-b from-navy/80 via-navy/60 to-navy/80"></div>
         </div>
         
-        <div className="relative z-10 container mx-auto px-4 text-center text-white mt-12">
+        <div className="relative z-10 container mx-auto px-4 text-center text-white mt-12 hero-text">
           <Reveal delay={0.1}>
             <span className="inline-block py-1 px-4 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-sm md:text-base font-medium mb-6 uppercase tracking-widest text-gold">
               Residential • Industrial • Commercial | 24/7 Available
@@ -32,13 +32,13 @@ export default function Home() {
           </Reveal>
           
           <Reveal delay={0.2}>
-            <h1 className="text-5xl md:text-7xl lg:text-8xl font-marathi font-bold mb-6 text-balance drop-shadow-lg leading-tight">
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-marathi font-bold mb-6 text-balance leading-tight text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]">
               नाशिकचा विश्वासू<br className="hidden md:block"/> पाणी पुरवठादार
             </h1>
           </Reveal>
           
           <Reveal delay={0.3}>
-            <p className="text-xl md:text-3xl font-serif text-gray-200 mb-10 text-balance max-w-3xl mx-auto">
+            <p className="text-xl md:text-3xl font-serif text-yellow-200 mb-10 text-balance max-w-3xl mx-auto drop-shadow-md">
               Nashik's Most Trusted Water Tanker Supplier Since 1997
             </p>
           </Reveal>

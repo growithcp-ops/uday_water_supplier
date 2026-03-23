@@ -71,6 +71,12 @@
     @apply font-serif tracking-tight text-navy;
   }
 
+  .hero-text h1,
+  .hero-text h2,
+  .hero-text h3 {
+    @apply text-white;
+  }
+
   /* Specific class for Marathi text headers */
   .font-marathi {
     font-family: var(--font-mukta);
