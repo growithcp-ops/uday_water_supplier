@@ -89,7 +89,7 @@ export default function Home() {
             </div>
             <div className="px-4">
               <div className="text-3xl md:text-5xl font-bold text-white mb-2 font-serif">
-                {statsInView ? <CountUp end={500} duration={2.5} /> : "0"}+
+                {statsInView ? <CountUp end={5000} duration={2.5} separator="," /> : "0"}+
               </div>
               <p className="text-gray-400 font-medium uppercase tracking-wider text-xs md:text-sm">Happy Customers</p>
             </div>

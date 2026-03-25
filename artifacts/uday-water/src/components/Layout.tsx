@@ -147,7 +147,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <div>
               <h4 className="text-xl font-serif font-bold mb-6 border-b border-white/20 pb-2 inline-block">Service Areas in Nashik</h4>
               <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Satpur • Ambad • Nashik Road • Cidco • Gangapur Road • Trimbakeshwar
+                Nashik
               </p>
               
               <div className="space-y-4">
