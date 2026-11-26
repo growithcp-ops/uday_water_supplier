@@ -29,12 +29,10 @@ function Router() {
 }
 
 function App() {
-  const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
-
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
-        <WouterRouter base={baseUrl}>
+        <WouterRouter>
           <Router />
         </WouterRouter>
         <Toaster />
